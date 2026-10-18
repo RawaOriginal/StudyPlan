@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "api/study-coach.ts": {
+      "maxDuration": 30
+    },
+    "api/parse-document.ts": {
+      "maxDuration": 30
+    },
+    "api/generate-plan.ts": {
+      "maxDuration": 30
+    },
+    "api/delete-account.ts": {
+      "maxDuration": 15
+    }
+  }
+}
